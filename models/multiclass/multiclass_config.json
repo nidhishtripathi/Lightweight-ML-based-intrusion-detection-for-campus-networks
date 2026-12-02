@@ -1,0 +1,57 @@
+{
+  "task": "multiclass_intrusion_detection",
+  "verified_classes": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Spoofing",
+    "Brute Force"
+  ],
+  "class_mapping": {
+    "Benign": 0,
+    "DDoS": 1,
+    "DoS": 2,
+    "Spoofing": 3,
+    "Brute Force": 4
+  },
+  "unverified_classes_excluded": [
+    "Mirai",
+    "Web-based",
+    "Recon"
+  ],
+  "feature_count": 63,
+  "split_sizes": {
+    "train": 438674,
+    "val": 94002,
+    "test": 94002
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.5146273483542904,
+      "macro_f1": 0.5451817604290857,
+      "weighted_f1": 0.5983397592402103,
+      "latency_us": 0.7062036330003804,
+      "throughput": 1416022.1687778563,
+      "train_time_s": 66.6983814239502,
+      "model_size_kb": 5.3046875
+    },
+    "Linear SVM": {
+      "accuracy": 0.8303333971617625,
+      "macro_f1": 0.5787396559566084,
+      "weighted_f1": 0.8001837244791988,
+      "latency_us": 0.6218077880225661,
+      "throughput": 1608214.0160710062,
+      "train_time_s": 259.5547602176666,
+      "model_size_kb": 5.265625
+    },
+    "Random Forest": {
+      "accuracy": 0.8469075126061147,
+      "macro_f1": 0.722952775181311,
+      "weighted_f1": 0.868031548733903,
+      "latency_us": 2.7595171306805955,
+      "throughput": 362382.2403136756,
+      "train_time_s": 26.064823389053345,
+      "model_size_kb": 10747.5771484375
+    }
+  }
+}
